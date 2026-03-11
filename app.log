@@ -1,0 +1,39 @@
+info: Server running on port 3000
+info: Server running on port 3000
+info: Server running on port 3000
+info: Server running on port 3000
+info: Server running on port 3000
+info: Server running on port 3000
+info: Server running on port 3000
+info: Server running on port 3000
+info: Server running on port 3000
+info: Server running on port 3000
+info: Server running on port 3000
+info: Server running on port 3000
+info: Server running on port 3000
+info: WhatsApp Authenticated
+info: WhatsApp Client Ready
+info: Sending message to 8801830178699
+error: Error sending message: Attempted to use detached Frame 'C31B2EFBA23C5EBBFA37AC4FA9952062'. {"stack":"Error: Attempted to use detached Frame 'C31B2EFBA23C5EBBFA37AC4FA9952062'.\n    at CdpFrame.<anonymous> (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\puppeteer-core\\lib\\cjs\\puppeteer\\util\\decorators.js:107:23)\n    at CdpPage.evaluate (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\puppeteer-core\\lib\\cjs\\puppeteer\\api\\Page.js:830:43)\n    at Client.sendMessage (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\whatsapp-web.js\\src\\Client.js:1083:44)\n    at sendMessageService (file:///C:/Users/Asus/Desktop/Whatsapp/src/services/whatsappService.js:8:31)\n    at file:///C:/Users/Asus/Desktop/Whatsapp/src/controllers/messageController.js:38:28\n    at file:///C:/Users/Asus/Desktop/Whatsapp/node_modules/p-queue/dist/index.js:378:37\n    at #tryToStartAnother (file:///C:/Users/Asus/Desktop/Whatsapp/node_modules/p-queue/dist/index.js:252:17)\n    at file:///C:/Users/Asus/Desktop/Whatsapp/node_modules/p-queue/dist/index.js:416:36\n    at new Promise (<anonymous>)\n    at PQueue.add (file:///C:/Users/Asus/Desktop/Whatsapp/node_modules/p-queue/dist/index.js:352:16)\n    at sendMessage (file:///C:/Users/Asus/Desktop/Whatsapp/src/controllers/messageController.js:36:42)\n    at Layer.handle [as handle_request] (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at next (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\express\\lib\\router\\route.js:149:13)\n    at Route.dispatch (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\express\\lib\\router\\route.js:119:3)\n    at Layer.handle [as handle_request] (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\express\\lib\\router\\index.js:284:15"}
+error: Error occurred: Attempted to use detached Frame 'C31B2EFBA23C5EBBFA37AC4FA9952062'. {"body":{"message":"Hello from my API","phone":"8801830178699"},"method":"POST","stack":"Error: Attempted to use detached Frame 'C31B2EFBA23C5EBBFA37AC4FA9952062'.\n    at CdpFrame.<anonymous> (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\puppeteer-core\\lib\\cjs\\puppeteer\\util\\decorators.js:107:23)\n    at CdpPage.evaluate (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\puppeteer-core\\lib\\cjs\\puppeteer\\api\\Page.js:830:43)\n    at Client.sendMessage (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\whatsapp-web.js\\src\\Client.js:1083:44)\n    at sendMessageService (file:///C:/Users/Asus/Desktop/Whatsapp/src/services/whatsappService.js:8:31)\n    at file:///C:/Users/Asus/Desktop/Whatsapp/src/controllers/messageController.js:38:28\n    at file:///C:/Users/Asus/Desktop/Whatsapp/node_modules/p-queue/dist/index.js:378:37\n    at #tryToStartAnother (file:///C:/Users/Asus/Desktop/Whatsapp/node_modules/p-queue/dist/index.js:252:17)\n    at file:///C:/Users/Asus/Desktop/Whatsapp/node_modules/p-queue/dist/index.js:416:36\n    at new Promise (<anonymous>)\n    at PQueue.add (file:///C:/Users/Asus/Desktop/Whatsapp/node_modules/p-queue/dist/index.js:352:16)\n    at sendMessage (file:///C:/Users/Asus/Desktop/Whatsapp/src/controllers/messageController.js:36:42)\n    at Layer.handle [as handle_request] (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at next (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\express\\lib\\router\\route.js:149:13)\n    at Route.dispatch (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\express\\lib\\router\\route.js:119:3)\n    at Layer.handle [as handle_request] (C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at C:\\Users\\Asus\\Desktop\\Whatsapp\\node_modules\\express\\lib\\router\\index.js:284:15","url":"/api/messages/send"}
+info: Server running on port 3000
+info: Server running on port 3000
+info: WhatsApp Authenticated
+info: Server running on port 3000
+info: WhatsApp Authenticated
+info: WhatsApp Client Ready
+info: Sending message to 8801830178700
+info: Attempt 1: Sending message to 8801830178700
+error: Error sending message: Cannot read properties of undefined (reading 'id') {"stack":"TypeError: Cannot read properties of undefined (reading 'id')\n    at file:///C:/Users/Asus/Desktop/Whatsapp/src/controllers/messageController.js:52:31\n    at async file:///C:/Users/Asus/Desktop/Whatsapp/node_modules/p-queue/dist/index.js:394:36"}
+error: Error occurred: Cannot read properties of undefined (reading 'id') {"body":{"message":"Hello from backend","phone":"8801830178700"},"method":"POST","stack":"TypeError: Cannot read properties of undefined (reading 'id')\n    at file:///C:/Users/Asus/Desktop/Whatsapp/src/controllers/messageController.js:52:31\n    at async file:///C:/Users/Asus/Desktop/Whatsapp/node_modules/p-queue/dist/index.js:394:36","url":"/api/messages/send"}
+info: Server running on port 3000
+info: WhatsApp Authenticated
+info: WhatsApp Client Ready
+info: Server running on port 3000
+info: WhatsApp Authenticated
+info: WhatsApp Client Ready
+info: Sending message to 8801830178700
+info: Attempt 1: Sending message to 8801830178700
+info: Message send response:
+info: Message sent successfully, ID: [object Object]
+info: Message sent successfully to 8801830178700
