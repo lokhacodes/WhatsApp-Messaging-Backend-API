@@ -1,3 +1,6 @@
-2026/03/11-13:47:25.193 4f88 Reusing MANIFEST C:\Users\Asus\Desktop\Whatsapp\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
-2026/03/11-13:47:25.511 4f88 Recovering log #4
-2026/03/11-13:47:25.520 4f88 Reusing old log C:\Users\Asus\Desktop\Whatsapp\.wwebjs_auth\session\Default\Local Storage\leveldb/000004.log 
+2026/03/11-17:40:13.121 5854 Reusing MANIFEST C:\Users\Asus\Desktop\Whatsapp\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/11-17:40:13.132 5854 Recovering log #4
+2026/03/11-17:40:13.138 5854 Reusing old log C:\Users\Asus\Desktop\Whatsapp\.wwebjs_auth\session\Default\Local Storage\leveldb/000004.log 
+2026/03/11-17:42:17.436 5854 Level-0 table #8: started
+2026/03/11-17:42:17.456 5854 Level-0 table #8: 24329 bytes OK
+2026/03/11-17:42:17.463 5854 Delete type=0 #4

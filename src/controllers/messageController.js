@@ -8,7 +8,7 @@ export const sendMessage = async (req, res, next) => {
   try {
     const { phone, message } = req.body;
 
-    // Validate payload
+  
     const validation = validateMessagePayload(phone, message);
     if (!validation.valid) {
       return res.status(400).json({
@@ -18,7 +18,7 @@ export const sendMessage = async (req, res, next) => {
       });
     }
 
-    // Check if WhatsApp client is ready - wait for it if not
+    
     try {
       await waitForClientReady();
     } catch (waitError) {
@@ -30,7 +30,7 @@ export const sendMessage = async (req, res, next) => {
       });
     }
 
-    // Double-check client info exists after waiting
+    
     if (!client.info) {
       logger.warn("Message send attempted while client not ready");
       return res.status(503).json({
@@ -40,16 +40,16 @@ export const sendMessage = async (req, res, next) => {
       });
     }
 
-    // Format phone number
+  
     const phoneValidation = validatePhoneNumber(phone);
     const formattedPhone = phoneValidation.formatted;
 
-    // Add to queue and get result
+    
     const queueTask = await messageQueue.add(async () => {
       logger.info(`Sending message to ${formattedPhone}`);
       const result = await sendMessageService(formattedPhone, message);
       
-      // Validate result structure with comprehensive checks
+      
       if (!result) {
         logger.error("Empty result from sendMessageService");
         throw new Error("Empty response from WhatsApp service");
@@ -67,7 +67,7 @@ export const sendMessage = async (req, res, next) => {
       };
     });
 
-    // Wait for queue task to complete
+  
     const result = await queueTask;
 
     logger.info(`Message sent successfully to ${formattedPhone}`);

@@ -12,7 +12,7 @@ export const client = new Client({
   }
 });
 
-// Promise-based readiness tracker
+
 let clientReadyPromise = null;
 let clientReadyResolver = null;
 
@@ -27,30 +27,30 @@ client.on("ready", () => {
 
 client.on("disconnected", () => {
   console.log("WhatsApp client disconnected");
-  // Reset the ready promise so next messages will wait for reconnection
+  
   clientReadyPromise = null;
   clientReadyResolver = null;
 });
 
 client.on("failure", (error) => {
   console.error("WhatsApp client failure:", error);
-  // Reset the ready promise on failure
+  
   clientReadyPromise = null;
   clientReadyResolver = null;
 });
 
-// Export function to wait for client to be ready
+
 export const waitForClientReady = () => {
   if (client.info && client.pupPage && !client.pupPage.isClosed()) {
     return Promise.resolve();
   }
   
-  // If already waiting, return existing promise
+  
   if (clientReadyPromise) {
     return clientReadyPromise;
   }
   
-  // Create new promise
+  
   clientReadyPromise = new Promise((resolve) => {
     clientReadyResolver = resolve;
   });

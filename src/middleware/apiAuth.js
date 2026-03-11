@@ -3,7 +3,7 @@ import { logger } from "../utils/logger.js";
 export const apiAuth = (req, res, next) => {
   const apiKey = req.headers["x-api-key"];
   
-  // Skip auth in development if no key configured
+  
   if (!process.env.API_KEY) {
     return next();
   }

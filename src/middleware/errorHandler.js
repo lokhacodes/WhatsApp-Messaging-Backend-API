@@ -1,7 +1,7 @@
 import { logger } from "../utils/logger.js";
 
 export const errorHandler = (err, req, res, next) => {
-  // Log the error with full details
+  
   logger.error("Error occurred:", {
     message: err.message,
     stack: err.stack,
@@ -10,7 +10,7 @@ export const errorHandler = (err, req, res, next) => {
     body: req.body
   });
 
-  // Handle specific error types
+  
   if (err.name === "ValidationError") {
     return res.status(400).json({
       success: false,
@@ -35,7 +35,7 @@ export const errorHandler = (err, req, res, next) => {
     });
   }
 
-  // Default to internal server error
+  
   const statusCode = err.statusCode || err.status || 500;
   
   res.status(statusCode).json({
@@ -48,7 +48,7 @@ export const errorHandler = (err, req, res, next) => {
   });
 };
 
-// Async handler wrapper to catch errors in async routes
+
 export const asyncHandler = (fn) => (req, res, next) => {
   Promise.resolve(fn(req, res, next)).catch(next);
 };
